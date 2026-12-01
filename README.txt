@@ -1,8 +1,8 @@
 
 name: Taylor Hickman  
 eid: tmh3799  
-appURL1: http://136.115.36.118:32760  
-appURL2: http://136.115.36.118:32761  
+appURL1: http://34.46.226.108:32760
+appURL2: http://34.46.226.108:32761
 comments: None
 Setup
 -----
